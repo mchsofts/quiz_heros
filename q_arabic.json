@@ -69,6 +69,430 @@
     "correctAnswer": "B",
     "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q05.wav",
     "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q05.wav"
+  },
+  
+[
+  {
+    "id": "Q006",
+    "difficulty": "easy",
+    "question": "أي محيط يُعد الأكبر مساحةً على سطح الأرض؟",
+    "options": {
+      "A": "المحيط الأطلسي",
+      "B": "المحيط الهندي",
+      "C": "المحيط الهادئ",
+      "D": "المحيط المتجمد الشمالي"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q06.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q06.wav"
+  },
+  {
+    "id": "Q007",
+    "difficulty": "easy",
+    "question": "كم عدد حجرات قلب الإنسان؟",
+    "options": {
+      "A": "حجرتان",
+      "B": "ثلاث حجرات",
+      "C": "أربع حجرات",
+      "D": "خمس حجرات"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q07.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q07.wav"
+  },
+  {
+    "id": "Q008",
+    "difficulty": "easy",
+    "question": "ما العملة الرسمية في اليابان؟",
+    "options": {
+      "A": "اليوان",
+      "B": "الين",
+      "C": "الوون",
+      "D": "الروبية"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q08.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q08.wav"
+  },
+  {
+    "id": "Q009",
+    "difficulty": "easy",
+    "question": "أي من هذه الحيوانات يُعد من الثدييات رغم أنه يستطيع الطيران؟",
+    "options": {
+      "A": "النسر",
+      "B": "الخفاش",
+      "C": "البومة",
+      "D": "البطريق"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q010",
+    "difficulty": "easy",
+    "question": "في أي دولة يقع برج بيزا المائل الشهير؟",
+    "options": {
+      "A": "فرنسا",
+      "B": "إسبانيا",
+      "C": "إيطاليا",
+      "D": "ألمانيا"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q011",
+    "difficulty": "medium",
+    "question": "ما اسم أول قمر صناعي أطلقه الإنسان إلى الفضاء؟",
+    "options": {
+      "A": "أبولو 11",
+      "B": "سبوتنيك 1",
+      "C": "فوستوك 1",
+      "D": "إكسبلورر 1"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q012",
+    "difficulty": "medium",
+    "question": "من رسم لوحة الموناليزا الشهيرة؟",
+    "options": {
+      "A": "بابلو بيكاسو",
+      "B": "فنسنت فان غوخ",
+      "C": "ليوناردو دافنشي",
+      "D": "كلود مونيه"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q013",
+    "difficulty": "medium",
+    "question": "ما الغاز الذي تمتصه النباتات من الهواء أثناء عملية البناء الضوئي؟",
+    "options": {
+      "A": "الأكسجين",
+      "B": "النيتروجين",
+      "C": "ثاني أكسيد الكربون",
+      "D": "الهيدروجين"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q014",
+    "difficulty": "medium",
+    "question": "في أي عام انتهت الحرب العالمية الثانية؟",
+    "options": {
+      "A": "1939",
+      "B": "1942",
+      "C": "1945",
+      "D": "1950"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q015",
+    "difficulty": "medium",
+    "question": "ما المضيق الذي يفصل بين قارتي آسيا وأمريكا الشمالية؟",
+    "options": {
+      "A": "مضيق جبل طارق",
+      "B": "مضيق بيرينغ",
+      "C": "مضيق هرمز",
+      "D": "مضيق البوسفور"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q016",
+    "difficulty": "medium",
+    "question": "ما العنصر الكيميائي الذي يحمل الرمز Hg؟",
+    "options": {
+      "A": "الفضة",
+      "B": "الزئبق",
+      "C": "الهيدروجين",
+      "D": "الرصاص"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q017",
+    "difficulty": "medium",
+    "question": "أي حضارة قديمة اشتهرت ببناء مدينة ماتشو بيتشو؟",
+    "options": {
+      "A": "الحضارة الرومانية",
+      "B": "حضارة المايا",
+      "C": "حضارة الإنكا",
+      "D": "الحضارة الفرعونية"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q018",
+    "difficulty": "medium",
+    "question": "ما اسم العملية التي تتحول فيها المادة من الحالة الصلبة إلى الغازية مباشرة؟",
+    "options": {
+      "A": "التكاثف",
+      "B": "التبخر",
+      "C": "التسامي",
+      "D": "التجمد"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q019",
+    "difficulty": "medium",
+    "question": "أي كوكب في المجموعة الشمسية يشتهر بحلقاته الكبيرة والبارزة؟",
+    "options": {
+      "A": "عطارد",
+      "B": "زحل",
+      "C": "الأرض",
+      "D": "المريخ"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q020",
+    "difficulty": "medium",
+    "question": "ما اسم العالم الذي اكتشف البنسلين؟",
+    "options": {
+      "A": "لويس باستور",
+      "B": "ألكسندر فليمنغ",
+      "C": "روبرت كوخ",
+      "D": "إدوارد جينر"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q021",
+    "difficulty": "medium",
+    "question": "أي دولة كانت تُعرف تاريخياً باسم بلاد فارس؟",
+    "options": {
+      "A": "العراق",
+      "B": "إيران",
+      "C": "أفغانستان",
+      "D": "باكستان"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q022",
+    "difficulty": "hard",
+    "question": "ما اسم أعمق نقطة معروفة في محيطات العالم؟",
+    "options": {
+      "A": "خندق بورتوريكو",
+      "B": "خندق جاوة",
+      "C": "تشالنجر ديب",
+      "D": "خندق تونغا"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q023",
+    "difficulty": "hard",
+    "question": "ما المعاهدة التي أنهت رسمياً حالة الحرب بين ألمانيا والحلفاء بعد الحرب العالمية الأولى؟",
+    "options": {
+      "A": "معاهدة باريس",
+      "B": "معاهدة فرساي",
+      "C": "معاهدة روما",
+      "D": "معاهدة فيينا"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q024",
+    "difficulty": "hard",
+    "question": "ما اسم العالم المسلم الذي يُعد من أبرز مؤسسي علم الجبر؟",
+    "options": {
+      "A": "ابن سينا",
+      "B": "الخوارزمي",
+      "C": "ابن الهيثم",
+      "D": "البيروني"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q025",
+    "difficulty": "hard",
+    "question": "أي عالم وضع القوانين الثلاثة الشهيرة لحركة الكواكب؟",
+    "options": {
+      "A": "نيكولاس كوبرنيكوس",
+      "B": "يوهانس كبلر",
+      "C": "غاليليو غاليلي",
+      "D": "إسحاق نيوتن"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q026",
+    "difficulty": "hard",
+    "question": "ما اسم القناة التي تربط البحر الأبيض المتوسط بالبحر الأحمر؟",
+    "options": {
+      "A": "قناة بنما",
+      "B": "قناة السويس",
+      "C": "قناة كورنث",
+      "D": "قناة كيل"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q027",
+    "difficulty": "hard",
+    "question": "ما اسم الجزيء الذي يحمل معظم المعلومات الوراثية في الكائنات الحية؟",
+    "options": {
+      "A": "البروتين",
+      "B": "الجلوكوز",
+      "C": "الحمض النووي DNA",
+      "D": "الكوليسترول"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q028",
+    "difficulty": "hard",
+    "question": "في أي مدينة تأسست الألعاب الأولمبية القديمة؟",
+    "options": {
+      "A": "أثينا",
+      "B": "روما",
+      "C": "أولمبيا",
+      "D": "إسبرطة"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q029",
+    "difficulty": "hard",
+    "question": "أي كاتب مسرحي إنجليزي ألّف مسرحية هاملت؟",
+    "options": {
+      "A": "تشارلز ديكنز",
+      "B": "ويليام شكسبير",
+      "C": "جورج برنارد شو",
+      "D": "أوسكار وايلد"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q030",
+    "difficulty": "hard",
+    "question": "ما اسم أول امرأة حصلت على جائزة نوبل؟",
+    "options": {
+      "A": "روزاليند فرانكلين",
+      "B": "ماري كوري",
+      "C": "جين غودال",
+      "D": "دوروثي هودجكين"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q031",
+    "difficulty": "hard",
+    "question": "ما اسم المعركة التي شهدت انتصار المسلمين بقيادة طارق بن زياد في بداية فتح الأندلس؟",
+    "options": {
+      "A": "معركة اليرموك",
+      "B": "معركة بلاط الشهداء",
+      "C": "معركة وادي لكة",
+      "D": "معركة القادسية"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q032",
+    "difficulty": "hard",
+    "question": "ما اسم الظاهرة التي تفسر انحناء الضوء عند مروره بالقرب من جسم ذي كتلة كبيرة جداً؟",
+    "options": {
+      "A": "الانعكاس الكلي",
+      "B": "الجاذبية",
+      "C": "الحيود",
+      "D": "الاستقطاب"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q033",
+    "difficulty": "hard",
+    "question": "أي إمبراطورية كانت عاصمتها مدينة القسطنطينية قبل فتحها عام 1453؟",
+    "options": {
+      "A": "الإمبراطورية الرومانية الغربية",
+      "B": "الإمبراطورية البيزنطية",
+      "C": "الإمبراطورية الفارسية",
+      "D": "الإمبراطورية المغولية"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q034",
+    "difficulty": "hard",
+    "question": "ما اسم العالم الذي صاغ مبدأ عدم اليقين في الفيزياء؟",
+    "options": {
+      "A": "ماكس بلانك",
+      "B": "فيرنر هايزنبرغ",
+      "C": "إرفين شرودنغر",
+      "D": "نيلز بور"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q035",
+    "difficulty": "hard",
+    "question": "أي عنصر كيميائي عدده الذري 79؟",
+    "options": {
+      "A": "الفضة",
+      "B": "البلاتين",
+      "C": "الذهب",
+      "D": "الزئبق"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "",
+    "callerAudio": ""
   }
+]
+
 ]
 ]
