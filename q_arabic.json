@@ -1,0 +1,74 @@
+[
+[
+  {
+    "id": "Q001",
+    "difficulty": "easy",
+    "question": "ما هو الكوكب المعروف بالكوكب الأحمر؟",
+    "options": {
+      "A": "الزهرة",
+      "B": "المريخ",
+      "C": "المشتري",
+      "D": "زحل"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q01.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q01.wav"
+  },
+  {
+    "id": "Q002",
+    "difficulty": "easy",
+    "question": "ما هو الحيوان الذي يُلقب بسفينة الصحراء؟",
+    "options": {
+      "A": "الحصان",
+      "B": "الفيل",
+      "C": "الجمل",
+      "D": "الغزال"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q02.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q02.wav"
+  },
+  {
+    "id": "Q003",
+    "difficulty": "medium",
+    "question": "ما هو العنصر الكيميائي الذي يرمز له بالرمز Au؟",
+    "options": {
+      "A": "الفضة",
+      "B": "الحديد",
+      "C": "النحاس",
+      "D": "الذهب"
+    },
+    "correctAnswer": "D",
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q03.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q03.wav"
+  },
+  {
+    "id": "Q004",
+    "difficulty": "medium",
+    "question": "من هو العالم الذي وضع نظرية النسبية؟",
+    "options": {
+      "A": "إسحاق نيوتن",
+      "B": "ألبرت أينشتاين",
+      "C": "غاليليو غاليلي",
+      "D": "توماس إديسون"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q04.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q04.wav"
+  },
+  {
+    "id": "Q005",
+    "difficulty": "medium",
+    "question": "ما هي الدولة التي تقع فيها مدينة إسطنبول؟",
+    "options": {
+      "A": "اليونان",
+      "B": "تركيا",
+      "C": "مصر",
+      "D": "إيران"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q05.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q05.wav"
+  }
+]
+]
