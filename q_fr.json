@@ -1,0 +1,212 @@
+[
+  {
+    "id": "Q001",
+    "difficulty": "easy",
+    "question": "Quelle est la capitale de la France ?",
+    "options": {
+      "A": "Lyon",
+      "B": "Paris",
+      "C": "Marseille",
+      "D": "Bordeaux"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-q01.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-help-q01.wav"
+  },
+  {
+    "id": "Q002",
+    "difficulty": "easy",
+    "question": "Quel monument célèbre se trouve au cœur de Paris ?",
+    "options": {
+      "A": "La tour Eiffel",
+      "B": "Le Colisée",
+      "C": "La tour de Pise",
+      "D": "Big Ben"
+    },
+    "correctAnswer": "A",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q003",
+    "difficulty": "easy",
+    "question": "Quelle est la devise officielle de la République française ?",
+    "options": {
+      "A": "Unité, Travail, Progrès",
+      "B": "Liberté, Égalité, Fraternité",
+      "C": "Paix, Justice, Solidarité",
+      "D": "Honneur et Patrie"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q004",
+    "difficulty": "easy",
+    "question": "Quel animal est le symbole traditionnel de la France ?",
+    "options": {
+      "A": "L'aigle",
+      "B": "Le lion",
+      "C": "Le coq gaulois",
+      "D": "L'ours"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q005",
+    "difficulty": "easy",
+    "question": "Quel jour célèbre-t-on la fête nationale française ?",
+    "options": {
+      "A": "Le 1er mai",
+      "B": "Le 8 mai",
+      "C": "Le 14 juillet",
+      "D": "Le 11 novembre"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q006",
+    "difficulty": "medium",
+    "question": "Quel fleuve traverse Paris ?",
+    "options": {
+      "A": "La Loire",
+      "B": "La Seine",
+      "C": "Le Rhône",
+      "D": "La Garonne"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q007",
+    "difficulty": "medium",
+    "question": "Qui a écrit le roman « Les Misérables » ?",
+    "options": {
+      "A": "Émile Zola",
+      "B": "Molière",
+      "C": "Victor Hugo",
+      "D": "Gustave Flaubert"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q008",
+    "difficulty": "medium",
+    "question": "Dans quelle ville se déroule principalement le festival de Cannes ?",
+    "options": {
+      "A": "Nice",
+      "B": "Cannes",
+      "C": "Montpellier",
+      "D": "Toulouse"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q009",
+    "difficulty": "medium",
+    "question": "Quel roi de France était surnommé le « Roi-Soleil » ?",
+    "options": {
+      "A": "Louis XIV",
+      "B": "Louis XVI",
+      "C": "François Ier",
+      "D": "Henri IV"
+    },
+    "correctAnswer": "A",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q010",
+    "difficulty": "medium",
+    "question": "Quel peintre français est célèbre pour la série des « Nymphéas » ?",
+    "options": {
+      "A": "Eugène Delacroix",
+      "B": "Claude Monet",
+      "C": "Paul Cézanne",
+      "D": "Edgar Degas"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q011",
+    "difficulty": "hard",
+    "question": "En quelle année la Révolution française a-t-elle commencé ?",
+    "options": {
+      "A": "1776",
+      "B": "1789",
+      "C": "1799",
+      "D": "1815"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q012",
+    "difficulty": "hard",
+    "question": "Quel traité a officiellement créé la Communauté économique européenne en 1957 ?",
+    "options": {
+      "A": "Le traité de Versailles",
+      "B": "Le traité de Rome",
+      "C": "Le traité de Maastricht",
+      "D": "Le traité de Paris"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q013",
+    "difficulty": "hard",
+    "question": "Quel écrivain français a reçu le prix Nobel de littérature en 1957 ?",
+    "options": {
+      "A": "Jean-Paul Sartre",
+      "B": "Albert Camus",
+      "C": "André Gide",
+      "D": "Romain Rolland"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q014",
+    "difficulty": "hard",
+    "question": "Quel architecte a conçu la pyramide du Louvre inaugurée en 1989 ?",
+    "options": {
+      "A": "Jean Nouvel",
+      "B": "Le Corbusier",
+      "C": "Ieoh Ming Pei",
+      "D": "Auguste Perret"
+    },
+    "correctAnswer": "C",
+    "questionAudio": "",
+    "callerAudio": ""
+  },
+  {
+    "id": "Q015",
+    "difficulty": "hard",
+    "question": "Quel événement du 10 août 1792 a contribué à la chute de la monarchie française ?",
+    "options": {
+      "A": "La prise de la Bastille",
+      "B": "La prise du palais des Tuileries",
+      "C": "Le coup d'État du 18 Brumaire",
+      "D": "La fuite à Varennes"
+    },
+    "correctAnswer": "B",
+    "questionAudio": "",
+    "callerAudio": ""
+  }
+]
