@@ -125,8 +125,8 @@
       "D": "البطريق"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q09.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q09.wav"
   },
   {
     "id": "Q010",
@@ -139,8 +139,8 @@
       "D": "ألمانيا"
     },
     "correctAnswer": "C",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q10.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q10.wav"
   },
   {
     "id": "Q011",
@@ -153,8 +153,8 @@
       "D": "إكسبلورر 1"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q11.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q11.wav"
   },
   {
     "id": "Q012",
@@ -167,8 +167,8 @@
       "D": "كلود مونيه"
     },
     "correctAnswer": "C",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q12.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q12.wav"
   },
   {
     "id": "Q013",
@@ -181,8 +181,8 @@
       "D": "الهيدروجين"
     },
     "correctAnswer": "C",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q13.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q13.wav"
   },
   {
     "id": "Q014",
@@ -195,8 +195,8 @@
       "D": "1950"
     },
     "correctAnswer": "C",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q14.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q14.wav"
   },
   {
     "id": "Q015",
@@ -209,8 +209,8 @@
       "D": "مضيق البوسفور"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q15.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q15.wav"
   },
   {
     "id": "Q016",
