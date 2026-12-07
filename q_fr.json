@@ -24,8 +24,8 @@
       "D": "Big Ben"
     },
     "correctAnswer": "A",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-q02.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-help-q02.wav"
   },
   {
     "id": "Q003",
@@ -38,8 +38,8 @@
       "D": "Honneur et Patrie"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-q03.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-help-q03.wav"
   },
   {
     "id": "Q004",
@@ -52,8 +52,8 @@
       "D": "L'ours"
     },
     "correctAnswer": "C",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-q04.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-help-q04.wav"
   },
   {
     "id": "Q005",
