@@ -223,8 +223,8 @@
       "D": "الرصاص"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q16.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q16.wav"
   },
   {
     "id": "Q017",
@@ -237,8 +237,8 @@
       "D": "الحضارة الفرعونية"
     },
     "correctAnswer": "C",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q17.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q17.wav"
   },
   {
     "id": "Q018",
@@ -251,8 +251,8 @@
       "D": "التجمد"
     },
     "correctAnswer": "C",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q18.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q18.wav"
   },
   {
     "id": "Q019",
@@ -265,8 +265,8 @@
       "D": "المريخ"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q19.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q19.wav"
   },
   {
     "id": "Q020",
@@ -279,8 +279,8 @@
       "D": "إدوارد جينر"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q20.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q20.wav"
   },
   {
     "id": "Q021",
@@ -293,8 +293,8 @@
       "D": "باكستان"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q21.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q21.wav"
   },
   {
     "id": "Q022",
@@ -307,8 +307,8 @@
       "D": "خندق تونغا"
     },
     "correctAnswer": "C",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q22.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q22.wav"
   },
   {
     "id": "Q023",
@@ -321,8 +321,8 @@
       "D": "معاهدة فيينا"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q23.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q23.wav"
   },
   {
     "id": "Q024",
@@ -335,8 +335,8 @@
       "D": "البيروني"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q24.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q24.wav"
   },
   {
     "id": "Q025",
@@ -349,8 +349,8 @@
       "D": "إسحاق نيوتن"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q25.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q25.wav"
   },
   {
     "id": "Q026",
@@ -363,8 +363,8 @@
       "D": "قناة كيل"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q26.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q26.wav"
   },
   {
     "id": "Q027",
@@ -377,8 +377,8 @@
       "D": "الكوليسترول"
     },
     "correctAnswer": "C",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q27.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q27.wav"
   },
   {
     "id": "Q028",
@@ -391,8 +391,8 @@
       "D": "إسبرطة"
     },
     "correctAnswer": "C",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q28.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q28.wav"
   },
   {
     "id": "Q029",
@@ -405,8 +405,8 @@
       "D": "أوسكار وايلد"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q29.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q29.wav"
   },
   {
     "id": "Q030",
@@ -419,8 +419,8 @@
       "D": "دوروثي هودجكين"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q30.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q30.wav"
   },
   {
     "id": "Q031",
@@ -433,8 +433,8 @@
       "D": "معركة القادسية"
     },
     "correctAnswer": "C",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q31.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q31.wav"
   },
   {
     "id": "Q032",
@@ -447,8 +447,8 @@
       "D": "الاستقطاب"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q32.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q32.wav"
   },
   {
     "id": "Q033",
@@ -461,8 +461,8 @@
       "D": "الإمبراطورية المغولية"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q33.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q33.wav"
   },
   {
     "id": "Q034",
@@ -475,8 +475,8 @@
       "D": "نيلز بور"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q34.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q34.wav"
   },
   {
     "id": "Q035",
@@ -489,8 +489,8 @@
       "D": "الزئبق"
     },
     "correctAnswer": "C",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q35.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q35.wav"
   }
 ]
 
