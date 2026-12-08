@@ -66,8 +66,8 @@
       "D": "Le 11 novembre"
     },
     "correctAnswer": "C",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-q05.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-help-q05.wav"
   },
   {
     "id": "Q006",
@@ -80,8 +80,8 @@
       "D": "La Garonne"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-q06.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-help-q06.wav"
   },
   {
     "id": "Q007",
@@ -94,8 +94,8 @@
       "D": "Gustave Flaubert"
     },
     "correctAnswer": "C",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-q07.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-help-q07.wav"
   },
   {
     "id": "Q008",
@@ -108,8 +108,8 @@
       "D": "Toulouse"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-q08.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-help-q08.wav"
   },
   {
     "id": "Q009",
@@ -122,8 +122,8 @@
       "D": "Henri IV"
     },
     "correctAnswer": "A",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-q09.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-help-q09.wav"
   },
   {
     "id": "Q010",
@@ -136,8 +136,8 @@
       "D": "Edgar Degas"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-q10.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-help-q10.wav"
   },
   {
     "id": "Q011",
@@ -150,8 +150,8 @@
       "D": "1815"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-q11.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-help-q11.wav"
   },
   {
     "id": "Q012",
@@ -164,8 +164,8 @@
       "D": "Le traité de Paris"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-q12.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-help-q12.wav"
   },
   {
     "id": "Q013",
@@ -178,8 +178,8 @@
       "D": "Romain Rolland"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-q13.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-help-q13.wav"
   },
   {
     "id": "Q014",
@@ -192,8 +192,8 @@
       "D": "Auguste Perret"
     },
     "correctAnswer": "C",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-q14.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-help-q14.wav"
   },
   {
     "id": "Q015",
@@ -206,7 +206,7 @@
       "D": "La fuite à Varennes"
     },
     "correctAnswer": "B",
-    "questionAudio": "",
-    "callerAudio": ""
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-q15.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/fr_audio/fr-help-q15.wav"
   }
 ]
