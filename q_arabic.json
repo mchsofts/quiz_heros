@@ -489,8 +489,39 @@
       "D": "الزئبق"
     },
     "correctAnswer": "C",
+	"category": "كيمياء"
     "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q35.wav",
     "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q35.wav"
+  },
+  {
+    "id": "Q036",
+    "difficulty": "hard",
+    "question": "في اي مدينة يُقام سنويا حفل جائزة نوبل للسلام ؟",
+    "options": {
+      "A": "كوبن هاغن",
+      "B": "ستوكهولم",
+      "C": "اسلو",
+      "D": "هلسنكي"
+    },
+    "correctAnswer": "D",
+	"category": "الجغرافيا"
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q36.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q36.wav"
+  },
+    {
+    "id": "Q037",
+    "difficulty": "hard",
+    "question": "ما كانت أول شركة في التاريخ تتخطى قيمتها السوقية مبلغ اثنين تريليون دولار أمريكي؟",
+    "options": {
+      "A": "أرامكو",
+      "B": "آبل",
+      "C": "أمازون",
+      "D": "مايكروسوفت"
+    },
+    "correctAnswer": "A",
+	"category": "الاقتصاد والأعمال"
+    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q37.wav",
+    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q37.wav"
   }
 ]
 
