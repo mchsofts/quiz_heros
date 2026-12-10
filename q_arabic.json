@@ -718,5 +718,20 @@
         "category": "من القائل؟",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q50.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q50.wav"
+    },
+    {
+        "id": "Q051",
+        "difficulty": "medium",
+        "question": "من القائل: «إذا غامرتَ في شرفٍ مرومِ، فلا تقنعْ بما دونَ النجومِ»؟",
+        "options": {
+            "A": "أبو تمام",
+            "B": "المتنبي",
+            "C": "أبو العلاء المعري",
+            "D": "البحتري"
+        },
+        "correctAnswer": "B",
+        "category": "من القائل؟",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q51.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q51.wav"
     }
 ]
