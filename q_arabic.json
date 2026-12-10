@@ -538,5 +538,20 @@
         "category": "التاريخ",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q38.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q38.wav"
+    },
+    {
+        "id": "Q039",
+        "difficulty": "medium",
+        "question": "من القائل: «علّمني وطني بأن دماء الشهداء هي التي ترسم حدود الوطن»؟",
+        "options": {
+            "A": "تشي جيفارا",
+            "B": "دوستويفسكي",
+            "C": "نيتشه",
+            "D": "رومل"
+        },
+        "correctAnswer": "A",
+        "category": "من القائل؟",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q39.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q39.wav"
     }
 ]
