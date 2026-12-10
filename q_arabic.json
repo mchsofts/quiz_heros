@@ -643,5 +643,20 @@
         "category": "السيرة النبوية",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q45.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q45.wav"
+    },
+    {
+        "id": "Q046",
+        "difficulty": "medium",
+        "question": "من الصحابي الذي قتل أبا جهل بعد إصابته في غزوة بدر، ثم أجهز عليه عبد الله بن مسعود؟",
+        "options": {
+            "A": "معاذ بن عمرو بن الجموح",
+            "B": "بلال بن رباح",
+            "C": "خالد بن الوليد",
+            "D": "الزبير بن العوام"
+        },
+        "correctAnswer": "A",
+        "category": "السيرة النبوية",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q46.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q46.wav"
     }
 ]
