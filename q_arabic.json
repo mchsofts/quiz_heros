@@ -1,529 +1,542 @@
 [
-[
-  {
-    "id": "Q001",
-    "difficulty": "easy",
-    "question": "ما هو الكوكب المعروف بالكوكب الأحمر؟",
-    "options": {
-      "A": "الزهرة",
-      "B": "المريخ",
-      "C": "المشتري",
-      "D": "زحل"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q01.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q01.wav"
-  },
-  {
-    "id": "Q002",
-    "difficulty": "easy",
-    "question": "ما هو الحيوان الذي يُلقب بسفينة الصحراء؟",
-    "options": {
-      "A": "الحصان",
-      "B": "الفيل",
-      "C": "الجمل",
-      "D": "الغزال"
-    },
-    "correctAnswer": "C",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q02.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q02.wav"
-  },
-  {
-    "id": "Q003",
-    "difficulty": "medium",
-    "question": "ما هو العنصر الكيميائي الذي يرمز له بالرمز Au؟",
-    "options": {
-      "A": "الفضة",
-      "B": "الحديد",
-      "C": "النحاس",
-      "D": "الذهب"
-    },
-    "correctAnswer": "D",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q03.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q03.wav"
-  },
-  {
-    "id": "Q004",
-    "difficulty": "medium",
-    "question": "من هو العالم الذي وضع نظرية النسبية؟",
-    "options": {
-      "A": "إسحاق نيوتن",
-      "B": "ألبرت أينشتاين",
-      "C": "غاليليو غاليلي",
-      "D": "توماس إديسون"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q04.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q04.wav"
-  },
-  {
-    "id": "Q005",
-    "difficulty": "medium",
-    "question": "ما هي الدولة التي تقع فيها مدينة إسطنبول؟",
-    "options": {
-      "A": "اليونان",
-      "B": "تركيا",
-      "C": "مصر",
-      "D": "إيران"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q05.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q05.wav"
-  },
-  
-[
-  {
-    "id": "Q006",
-    "difficulty": "easy",
-    "question": "أي محيط يُعد الأكبر مساحةً على سطح الأرض؟",
-    "options": {
-      "A": "المحيط الأطلسي",
-      "B": "المحيط الهندي",
-      "C": "المحيط الهادئ",
-      "D": "المحيط المتجمد الشمالي"
-    },
-    "correctAnswer": "C",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q06.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q06.wav"
-  },
-  {
-    "id": "Q007",
-    "difficulty": "easy",
-    "question": "كم عدد حجرات قلب الإنسان؟",
-    "options": {
-      "A": "حجرتان",
-      "B": "ثلاث حجرات",
-      "C": "أربع حجرات",
-      "D": "خمس حجرات"
-    },
-    "correctAnswer": "C",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q07.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q07.wav"
-  },
-  {
-    "id": "Q008",
-    "difficulty": "easy",
-    "question": "ما العملة الرسمية في اليابان؟",
-    "options": {
-      "A": "اليوان",
-      "B": "الين",
-      "C": "الوون",
-      "D": "الروبية"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q08.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q08.wav"
-  },
-  {
-    "id": "Q009",
-    "difficulty": "easy",
-    "question": "أي من هذه الحيوانات يُعد من الثدييات رغم أنه يستطيع الطيران؟",
-    "options": {
-      "A": "النسر",
-      "B": "الخفاش",
-      "C": "البومة",
-      "D": "البطريق"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q09.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q09.wav"
-  },
-  {
-    "id": "Q010",
-    "difficulty": "easy",
-    "question": "في أي دولة يقع برج بيزا المائل الشهير؟",
-    "options": {
-      "A": "فرنسا",
-      "B": "إسبانيا",
-      "C": "إيطاليا",
-      "D": "ألمانيا"
-    },
-    "correctAnswer": "C",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q10.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q10.wav"
-  },
-  {
-    "id": "Q011",
-    "difficulty": "medium",
-    "question": "ما اسم أول قمر صناعي أطلقه الإنسان إلى الفضاء؟",
-    "options": {
-      "A": "أبولو 11",
-      "B": "سبوتنيك 1",
-      "C": "فوستوك 1",
-      "D": "إكسبلورر 1"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q11.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q11.wav"
-  },
-  {
-    "id": "Q012",
-    "difficulty": "medium",
-    "question": "من رسم لوحة الموناليزا الشهيرة؟",
-    "options": {
-      "A": "بابلو بيكاسو",
-      "B": "فنسنت فان غوخ",
-      "C": "ليوناردو دافنشي",
-      "D": "كلود مونيه"
-    },
-    "correctAnswer": "C",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q12.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q12.wav"
-  },
-  {
-    "id": "Q013",
-    "difficulty": "medium",
-    "question": "ما الغاز الذي تمتصه النباتات من الهواء أثناء عملية البناء الضوئي؟",
-    "options": {
-      "A": "الأكسجين",
-      "B": "النيتروجين",
-      "C": "ثاني أكسيد الكربون",
-      "D": "الهيدروجين"
-    },
-    "correctAnswer": "C",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q13.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q13.wav"
-  },
-  {
-    "id": "Q014",
-    "difficulty": "medium",
-    "question": "في أي عام انتهت الحرب العالمية الثانية؟",
-    "options": {
-      "A": "1939",
-      "B": "1942",
-      "C": "1945",
-      "D": "1950"
-    },
-    "correctAnswer": "C",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q14.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q14.wav"
-  },
-  {
-    "id": "Q015",
-    "difficulty": "medium",
-    "question": "ما المضيق الذي يفصل بين قارتي آسيا وأمريكا الشمالية؟",
-    "options": {
-      "A": "مضيق جبل طارق",
-      "B": "مضيق بيرينغ",
-      "C": "مضيق هرمز",
-      "D": "مضيق البوسفور"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q15.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q15.wav"
-  },
-  {
-    "id": "Q016",
-    "difficulty": "medium",
-    "question": "ما العنصر الكيميائي الذي يحمل الرمز Hg؟",
-    "options": {
-      "A": "الفضة",
-      "B": "الزئبق",
-      "C": "الهيدروجين",
-      "D": "الرصاص"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q16.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q16.wav"
-  },
-  {
-    "id": "Q017",
-    "difficulty": "medium",
-    "question": "أي حضارة قديمة اشتهرت ببناء مدينة ماتشو بيتشو؟",
-    "options": {
-      "A": "الحضارة الرومانية",
-      "B": "حضارة المايا",
-      "C": "حضارة الإنكا",
-      "D": "الحضارة الفرعونية"
-    },
-    "correctAnswer": "C",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q17.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q17.wav"
-  },
-  {
-    "id": "Q018",
-    "difficulty": "medium",
-    "question": "ما اسم العملية التي تتحول فيها المادة من الحالة الصلبة إلى الغازية مباشرة؟",
-    "options": {
-      "A": "التكاثف",
-      "B": "التبخر",
-      "C": "التسامي",
-      "D": "التجمد"
-    },
-    "correctAnswer": "C",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q18.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q18.wav"
-  },
-  {
-    "id": "Q019",
-    "difficulty": "medium",
-    "question": "أي كوكب في المجموعة الشمسية يشتهر بحلقاته الكبيرة والبارزة؟",
-    "options": {
-      "A": "عطارد",
-      "B": "زحل",
-      "C": "الأرض",
-      "D": "المريخ"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q19.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q19.wav"
-  },
-  {
-    "id": "Q020",
-    "difficulty": "medium",
-    "question": "ما اسم العالم الذي اكتشف البنسلين؟",
-    "options": {
-      "A": "لويس باستور",
-      "B": "ألكسندر فليمنغ",
-      "C": "روبرت كوخ",
-      "D": "إدوارد جينر"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q20.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q20.wav"
-  },
-  {
-    "id": "Q021",
-    "difficulty": "medium",
-    "question": "أي دولة كانت تُعرف تاريخياً باسم بلاد فارس؟",
-    "options": {
-      "A": "العراق",
-      "B": "إيران",
-      "C": "أفغانستان",
-      "D": "باكستان"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q21.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q21.wav"
-  },
-  {
-    "id": "Q022",
-    "difficulty": "hard",
-    "question": "ما اسم أعمق نقطة معروفة في محيطات العالم؟",
-    "options": {
-      "A": "خندق بورتوريكو",
-      "B": "خندق جاوة",
-      "C": "تشالنجر ديب",
-      "D": "خندق تونغا"
-    },
-    "correctAnswer": "C",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q22.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q22.wav"
-  },
-  {
-    "id": "Q023",
-    "difficulty": "hard",
-    "question": "ما المعاهدة التي أنهت رسمياً حالة الحرب بين ألمانيا والحلفاء بعد الحرب العالمية الأولى؟",
-    "options": {
-      "A": "معاهدة باريس",
-      "B": "معاهدة فرساي",
-      "C": "معاهدة روما",
-      "D": "معاهدة فيينا"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q23.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q23.wav"
-  },
-  {
-    "id": "Q024",
-    "difficulty": "hard",
-    "question": "ما اسم العالم المسلم الذي يُعد من أبرز مؤسسي علم الجبر؟",
-    "options": {
-      "A": "ابن سينا",
-      "B": "الخوارزمي",
-      "C": "ابن الهيثم",
-      "D": "البيروني"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q24.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q24.wav"
-  },
-  {
-    "id": "Q025",
-    "difficulty": "hard",
-    "question": "أي عالم وضع القوانين الثلاثة الشهيرة لحركة الكواكب؟",
-    "options": {
-      "A": "نيكولاس كوبرنيكوس",
-      "B": "يوهانس كبلر",
-      "C": "غاليليو غاليلي",
-      "D": "إسحاق نيوتن"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q25.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q25.wav"
-  },
-  {
-    "id": "Q026",
-    "difficulty": "hard",
-    "question": "ما اسم القناة التي تربط البحر الأبيض المتوسط بالبحر الأحمر؟",
-    "options": {
-      "A": "قناة بنما",
-      "B": "قناة السويس",
-      "C": "قناة كورنث",
-      "D": "قناة كيل"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q26.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q26.wav"
-  },
-  {
-    "id": "Q027",
-    "difficulty": "hard",
-    "question": "ما اسم الجزيء الذي يحمل معظم المعلومات الوراثية في الكائنات الحية؟",
-    "options": {
-      "A": "البروتين",
-      "B": "الجلوكوز",
-      "C": "الحمض النووي DNA",
-      "D": "الكوليسترول"
-    },
-    "correctAnswer": "C",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q27.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q27.wav"
-  },
-  {
-    "id": "Q028",
-    "difficulty": "hard",
-    "question": "في أي مدينة تأسست الألعاب الأولمبية القديمة؟",
-    "options": {
-      "A": "أثينا",
-      "B": "روما",
-      "C": "أولمبيا",
-      "D": "إسبرطة"
-    },
-    "correctAnswer": "C",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q28.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q28.wav"
-  },
-  {
-    "id": "Q029",
-    "difficulty": "hard",
-    "question": "أي كاتب مسرحي إنجليزي ألّف مسرحية هاملت؟",
-    "options": {
-      "A": "تشارلز ديكنز",
-      "B": "ويليام شكسبير",
-      "C": "جورج برنارد شو",
-      "D": "أوسكار وايلد"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q29.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q29.wav"
-  },
-  {
-    "id": "Q030",
-    "difficulty": "hard",
-    "question": "ما اسم أول امرأة حصلت على جائزة نوبل؟",
-    "options": {
-      "A": "روزاليند فرانكلين",
-      "B": "ماري كوري",
-      "C": "جين غودال",
-      "D": "دوروثي هودجكين"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q30.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q30.wav"
-  },
-  {
-    "id": "Q031",
-    "difficulty": "hard",
-    "question": "ما اسم المعركة التي شهدت انتصار المسلمين بقيادة طارق بن زياد في بداية فتح الأندلس؟",
-    "options": {
-      "A": "معركة اليرموك",
-      "B": "معركة بلاط الشهداء",
-      "C": "معركة وادي لكة",
-      "D": "معركة القادسية"
-    },
-    "correctAnswer": "C",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q31.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q31.wav"
-  },
-  {
-    "id": "Q032",
-    "difficulty": "hard",
-    "question": "ما اسم الظاهرة التي تفسر انحناء الضوء عند مروره بالقرب من جسم ذي كتلة كبيرة جداً؟",
-    "options": {
-      "A": "الانعكاس الكلي",
-      "B": "الجاذبية",
-      "C": "الحيود",
-      "D": "الاستقطاب"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q32.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q32.wav"
-  },
-  {
-    "id": "Q033",
-    "difficulty": "hard",
-    "question": "أي إمبراطورية كانت عاصمتها مدينة القسطنطينية قبل فتحها عام 1453؟",
-    "options": {
-      "A": "الإمبراطورية الرومانية الغربية",
-      "B": "الإمبراطورية البيزنطية",
-      "C": "الإمبراطورية الفارسية",
-      "D": "الإمبراطورية المغولية"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q33.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q33.wav"
-  },
-  {
-    "id": "Q034",
-    "difficulty": "hard",
-    "question": "ما اسم العالم الذي صاغ مبدأ عدم اليقين في الفيزياء؟",
-    "options": {
-      "A": "ماكس بلانك",
-      "B": "فيرنر هايزنبرغ",
-      "C": "إرفين شرودنغر",
-      "D": "نيلز بور"
-    },
-    "correctAnswer": "B",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q34.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q34.wav"
-  },
-  {
-    "id": "Q035",
-    "difficulty": "hard",
-    "question": "أي عنصر كيميائي عدده الذري 79؟",
-    "options": {
-      "A": "الفضة",
-      "B": "البلاتين",
-      "C": "الذهب",
-      "D": "الزئبق"
-    },
-    "correctAnswer": "C",
-	"category": "كيمياء",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q35.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q35.wav"
-  },
-  {
-    "id": "Q036",
-    "difficulty": "hard",
-    "question": "في اي مدينة يُقام سنويا حفل جائزة نوبل للسلام ؟",
-    "options": {
-      "A": "كوبن هاغن",
-      "B": "ستوكهولم",
-      "C": "اسلو",
-      "D": "هلسنكي"
-    },
-    "correctAnswer": "D",
-	"category": "الجغرافيا",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q36.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q36.wav"
-  },
+    [
+        {
+            "id": "Q001",
+            "difficulty": "easy",
+            "question": "ما هو الكوكب المعروف بالكوكب الأحمر؟",
+            "options": {
+                "A": "الزهرة",
+                "B": "المريخ",
+                "C": "المشتري",
+                "D": "زحل"
+            },
+            "correctAnswer": "B",
+            "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q01.wav",
+            "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q01.wav"
+        },
+        {
+            "id": "Q002",
+            "difficulty": "easy",
+            "question": "ما هو الحيوان الذي يُلقب بسفينة الصحراء؟",
+            "options": {
+                "A": "الحصان",
+                "B": "الفيل",
+                "C": "الجمل",
+                "D": "الغزال"
+            },
+            "correctAnswer": "C",
+            "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q02.wav",
+            "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q02.wav"
+        },
+        {
+            "id": "Q003",
+            "difficulty": "medium",
+            "question": "ما هو العنصر الكيميائي الذي يرمز له بالرمز Au؟",
+            "options": {
+                "A": "الفضة",
+                "B": "الحديد",
+                "C": "النحاس",
+                "D": "الذهب"
+            },
+            "correctAnswer": "D",
+            "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q03.wav",
+            "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q03.wav"
+        },
+        {
+            "id": "Q004",
+            "difficulty": "medium",
+            "question": "من هو العالم الذي وضع نظرية النسبية؟",
+            "options": {
+                "A": "إسحاق نيوتن",
+                "B": "ألبرت أينشتاين",
+                "C": "غاليليو غاليلي",
+                "D": "توماس إديسون"
+            },
+            "correctAnswer": "B",
+            "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q04.wav",
+            "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q04.wav"
+        },
+        {
+            "id": "Q005",
+            "difficulty": "medium",
+            "question": "ما هي الدولة التي تقع فيها مدينة إسطنبول؟",
+            "options": {
+                "A": "اليونان",
+                "B": "تركيا",
+                "C": "مصر",
+                "D": "إيران"
+            },
+            "correctAnswer": "B",
+            "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q05.wav",
+            "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q05.wav"
+        },
+        [
+            {
+                "id": "Q006",
+                "difficulty": "easy",
+                "question": "أي محيط يُعد الأكبر مساحةً على سطح الأرض؟",
+                "options": {
+                    "A": "المحيط الأطلسي",
+                    "B": "المحيط الهندي",
+                    "C": "المحيط الهادئ",
+                    "D": "المحيط المتجمد الشمالي"
+                },
+                "correctAnswer": "C",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q06.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q06.wav"
+            },
+            {
+                "id": "Q007",
+                "difficulty": "easy",
+                "question": "كم عدد حجرات قلب الإنسان؟",
+                "options": {
+                    "A": "حجرتان",
+                    "B": "ثلاث حجرات",
+                    "C": "أربع حجرات",
+                    "D": "خمس حجرات"
+                },
+                "correctAnswer": "C",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q07.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q07.wav"
+            },
+            {
+                "id": "Q008",
+                "difficulty": "easy",
+                "question": "ما العملة الرسمية في اليابان؟",
+                "options": {
+                    "A": "اليوان",
+                    "B": "الين",
+                    "C": "الوون",
+                    "D": "الروبية"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q08.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q08.wav"
+            },
+            {
+                "id": "Q009",
+                "difficulty": "easy",
+                "question": "أي من هذه الحيوانات يُعد من الثدييات رغم أنه يستطيع الطيران؟",
+                "options": {
+                    "A": "النسر",
+                    "B": "الخفاش",
+                    "C": "البومة",
+                    "D": "البطريق"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q09.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q09.wav"
+            },
+            {
+                "id": "Q010",
+                "difficulty": "easy",
+                "question": "في أي دولة يقع برج بيزا المائل الشهير؟",
+                "options": {
+                    "A": "فرنسا",
+                    "B": "إسبانيا",
+                    "C": "إيطاليا",
+                    "D": "ألمانيا"
+                },
+                "correctAnswer": "C",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q10.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q10.wav"
+            },
+            {
+                "id": "Q011",
+                "difficulty": "medium",
+                "question": "ما اسم أول قمر صناعي أطلقه الإنسان إلى الفضاء؟",
+                "options": {
+                    "A": "أبولو 11",
+                    "B": "سبوتنيك 1",
+                    "C": "فوستوك 1",
+                    "D": "إكسبلورر 1"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q11.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q11.wav"
+            },
+            {
+                "id": "Q012",
+                "difficulty": "medium",
+                "question": "من رسم لوحة الموناليزا الشهيرة؟",
+                "options": {
+                    "A": "بابلو بيكاسو",
+                    "B": "فنسنت فان غوخ",
+                    "C": "ليوناردو دافنشي",
+                    "D": "كلود مونيه"
+                },
+                "correctAnswer": "C",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q12.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q12.wav"
+            },
+            {
+                "id": "Q013",
+                "difficulty": "medium",
+                "question": "ما الغاز الذي تمتصه النباتات من الهواء أثناء عملية البناء الضوئي؟",
+                "options": {
+                    "A": "الأكسجين",
+                    "B": "النيتروجين",
+                    "C": "ثاني أكسيد الكربون",
+                    "D": "الهيدروجين"
+                },
+                "correctAnswer": "C",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q13.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q13.wav"
+            },
+            {
+                "id": "Q014",
+                "difficulty": "medium",
+                "question": "في أي عام انتهت الحرب العالمية الثانية؟",
+                "options": {
+                    "A": "1939",
+                    "B": "1942",
+                    "C": "1945",
+                    "D": "1950"
+                },
+                "correctAnswer": "C",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q14.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q14.wav"
+            },
+            {
+                "id": "Q015",
+                "difficulty": "medium",
+                "question": "ما المضيق الذي يفصل بين قارتي آسيا وأمريكا الشمالية؟",
+                "options": {
+                    "A": "مضيق جبل طارق",
+                    "B": "مضيق بيرينغ",
+                    "C": "مضيق هرمز",
+                    "D": "مضيق البوسفور"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q15.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q15.wav"
+            },
+            {
+                "id": "Q016",
+                "difficulty": "medium",
+                "question": "ما العنصر الكيميائي الذي يحمل الرمز Hg؟",
+                "options": {
+                    "A": "الفضة",
+                    "B": "الزئبق",
+                    "C": "الهيدروجين",
+                    "D": "الرصاص"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q16.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q16.wav"
+            },
+            {
+                "id": "Q017",
+                "difficulty": "medium",
+                "question": "أي حضارة قديمة اشتهرت ببناء مدينة ماتشو بيتشو؟",
+                "options": {
+                    "A": "الحضارة الرومانية",
+                    "B": "حضارة المايا",
+                    "C": "حضارة الإنكا",
+                    "D": "الحضارة الفرعونية"
+                },
+                "correctAnswer": "C",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q17.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q17.wav"
+            },
+            {
+                "id": "Q018",
+                "difficulty": "medium",
+                "question": "ما اسم العملية التي تتحول فيها المادة من الحالة الصلبة إلى الغازية مباشرة؟",
+                "options": {
+                    "A": "التكاثف",
+                    "B": "التبخر",
+                    "C": "التسامي",
+                    "D": "التجمد"
+                },
+                "correctAnswer": "C",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q18.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q18.wav"
+            },
+            {
+                "id": "Q019",
+                "difficulty": "medium",
+                "question": "أي كوكب في المجموعة الشمسية يشتهر بحلقاته الكبيرة والبارزة؟",
+                "options": {
+                    "A": "عطارد",
+                    "B": "زحل",
+                    "C": "الأرض",
+                    "D": "المريخ"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q19.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q19.wav"
+            },
+            {
+                "id": "Q020",
+                "difficulty": "medium",
+                "question": "ما اسم العالم الذي اكتشف البنسلين؟",
+                "options": {
+                    "A": "لويس باستور",
+                    "B": "ألكسندر فليمنغ",
+                    "C": "روبرت كوخ",
+                    "D": "إدوارد جينر"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q20.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q20.wav"
+            },
+            {
+                "id": "Q021",
+                "difficulty": "medium",
+                "question": "أي دولة كانت تُعرف تاريخياً باسم بلاد فارس؟",
+                "options": {
+                    "A": "العراق",
+                    "B": "إيران",
+                    "C": "أفغانستان",
+                    "D": "باكستان"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q21.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q21.wav"
+            },
+            {
+                "id": "Q022",
+                "difficulty": "hard",
+                "question": "ما اسم أعمق نقطة معروفة في محيطات العالم؟",
+                "options": {
+                    "A": "خندق بورتوريكو",
+                    "B": "خندق جاوة",
+                    "C": "تشالنجر ديب",
+                    "D": "خندق تونغا"
+                },
+                "correctAnswer": "C",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q22.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q22.wav"
+            },
+            {
+                "id": "Q023",
+                "difficulty": "hard",
+                "question": "ما المعاهدة التي أنهت رسمياً حالة الحرب بين ألمانيا والحلفاء بعد الحرب العالمية الأولى؟",
+                "options": {
+                    "A": "معاهدة باريس",
+                    "B": "معاهدة فرساي",
+                    "C": "معاهدة روما",
+                    "D": "معاهدة فيينا"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q23.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q23.wav"
+            },
+            {
+                "id": "Q024",
+                "difficulty": "hard",
+                "question": "ما اسم العالم المسلم الذي يُعد من أبرز مؤسسي علم الجبر؟",
+                "options": {
+                    "A": "ابن سينا",
+                    "B": "الخوارزمي",
+                    "C": "ابن الهيثم",
+                    "D": "البيروني"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q24.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q24.wav"
+            },
+            {
+                "id": "Q025",
+                "difficulty": "hard",
+                "question": "أي عالم وضع القوانين الثلاثة الشهيرة لحركة الكواكب؟",
+                "options": {
+                    "A": "نيكولاس كوبرنيكوس",
+                    "B": "يوهانس كبلر",
+                    "C": "غاليليو غاليلي",
+                    "D": "إسحاق نيوتن"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q25.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q25.wav"
+            },
+            {
+                "id": "Q026",
+                "difficulty": "hard",
+                "question": "ما اسم القناة التي تربط البحر الأبيض المتوسط بالبحر الأحمر؟",
+                "options": {
+                    "A": "قناة بنما",
+                    "B": "قناة السويس",
+                    "C": "قناة كورنث",
+                    "D": "قناة كيل"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q26.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q26.wav"
+            },
+            {
+                "id": "Q027",
+                "difficulty": "hard",
+                "question": "ما اسم الجزيء الذي يحمل معظم المعلومات الوراثية في الكائنات الحية؟",
+                "options": {
+                    "A": "البروتين",
+                    "B": "الجلوكوز",
+                    "C": "الحمض النووي DNA",
+                    "D": "الكوليسترول"
+                },
+                "correctAnswer": "C",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q27.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q27.wav"
+            },
+            {
+                "id": "Q028",
+                "difficulty": "hard",
+                "question": "في أي مدينة تأسست الألعاب الأولمبية القديمة؟",
+                "options": {
+                    "A": "أثينا",
+                    "B": "روما",
+                    "C": "أولمبيا",
+                    "D": "إسبرطة"
+                },
+                "correctAnswer": "C",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q28.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q28.wav"
+            },
+            {
+                "id": "Q029",
+                "difficulty": "hard",
+                "question": "أي كاتب مسرحي إنجليزي ألّف مسرحية هاملت؟",
+                "options": {
+                    "A": "تشارلز ديكنز",
+                    "B": "ويليام شكسبير",
+                    "C": "جورج برنارد شو",
+                    "D": "أوسكار وايلد"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q29.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q29.wav"
+            },
+            {
+                "id": "Q030",
+                "difficulty": "hard",
+                "question": "ما اسم أول امرأة حصلت على جائزة نوبل؟",
+                "options": {
+                    "A": "روزاليند فرانكلين",
+                    "B": "ماري كوري",
+                    "C": "جين غودال",
+                    "D": "دوروثي هودجكين"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q30.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q30.wav"
+            },
+            {
+                "id": "Q031",
+                "difficulty": "hard",
+                "question": "ما اسم المعركة التي شهدت انتصار المسلمين بقيادة طارق بن زياد في بداية فتح الأندلس؟",
+                "options": {
+                    "A": "معركة اليرموك",
+                    "B": "معركة بلاط الشهداء",
+                    "C": "معركة وادي لكة",
+                    "D": "معركة القادسية"
+                },
+                "correctAnswer": "C",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q31.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q31.wav"
+            },
+            {
+                "id": "Q032",
+                "difficulty": "hard",
+                "question": "ما اسم الظاهرة التي تفسر انحناء الضوء عند مروره بالقرب من جسم ذي كتلة كبيرة جداً؟",
+                "options": {
+                    "A": "الانعكاس الكلي",
+                    "B": "الجاذبية",
+                    "C": "الحيود",
+                    "D": "الاستقطاب"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q32.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q32.wav"
+            },
+            {
+                "id": "Q033",
+                "difficulty": "hard",
+                "question": "أي إمبراطورية كانت عاصمتها مدينة القسطنطينية قبل فتحها عام 1453؟",
+                "options": {
+                    "A": "الإمبراطورية الرومانية الغربية",
+                    "B": "الإمبراطورية البيزنطية",
+                    "C": "الإمبراطورية الفارسية",
+                    "D": "الإمبراطورية المغولية"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q33.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q33.wav"
+            },
+            {
+                "id": "Q034",
+                "difficulty": "hard",
+                "question": "ما اسم العالم الذي صاغ مبدأ عدم اليقين في الفيزياء؟",
+                "options": {
+                    "A": "ماكس بلانك",
+                    "B": "فيرنر هايزنبرغ",
+                    "C": "إرفين شرودنغر",
+                    "D": "نيلز بور"
+                },
+                "correctAnswer": "B",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q34.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q34.wav"
+            },
+            {
+                "id": "Q035",
+                "difficulty": "hard",
+                "question": "أي عنصر كيميائي عدده الذري 79؟",
+                "options": {
+                    "A": "الفضة",
+                    "B": "البلاتين",
+                    "C": "الذهب",
+                    "D": "الزئبق"
+                },
+                "correctAnswer": "C",
+                "category": "كيمياء",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q35.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q35.wav"
+            },
+            {
+                "id": "Q036",
+                "difficulty": "hard",
+                "question": "في اي مدينة يُقام سنويا حفل جائزة نوبل للسلام ؟",
+                "options": {
+                    "A": "كوبن هاغن",
+                    "B": "ستوكهولم",
+                    "C": "اسلو",
+                    "D": "هلسنكي"
+                },
+                "correctAnswer": "D",
+                "category": "الجغرافيا",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q36.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q36.wav"
+            },
+            {
+                "id": "Q037",
+                "difficulty": "hard",
+                "question": "ما كانت أول شركة في التاريخ تتخطى قيمتها السوقية مبلغ اثنين تريليون دولار أمريكي؟",
+                "options": {
+                    "A": "أرامكو",
+                    "B": "آبل",
+                    "C": "أمازون",
+                    "D": "مايكروسوفت"
+                },
+                "correctAnswer": "A",
+                "category": "الاقتصاد والأعمال",
+                "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q37.wav",
+                "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q37.wav"
+            }
+        ]
+    ],
     {
-    "id": "Q037",
-    "difficulty": "hard",
-    "question": "ما كانت أول شركة في التاريخ تتخطى قيمتها السوقية مبلغ اثنين تريليون دولار أمريكي؟",
-    "options": {
-      "A": "أرامكو",
-      "B": "آبل",
-      "C": "أمازون",
-      "D": "مايكروسوفت"
-    },
-    "correctAnswer": "A",
-	"category": "الاقتصاد والأعمال",
-    "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q37.wav",
-    "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q37.wav"
-  }
-]
-
-]
+        "id": "Q038",
+        "difficulty": "hard",
+        "question": "ما الذي قام به الرئيس جروفر كليفلاند في البيت الأبيض واعتُبر سابقة لرئيس أمريكي؟",
+        "options": {
+            "A": "هدم طابقاً منه",
+            "B": "غيّر الأثاث",
+            "C": "تزوّج فيه",
+            "D": "طلاه باللون الأبيض"
+        },
+        "correctAnswer": "C",
+        "category": "التاريخ",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q38.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q38.wav"
+    }
 ]
