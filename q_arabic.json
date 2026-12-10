@@ -703,5 +703,20 @@
         "category": "من القائل؟",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q49.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q49.wav"
+    },
+    {
+        "id": "Q050",
+        "difficulty": "medium",
+        "question": "من القائل: «أكون أو لا أكون، تلك هي المسألة»؟",
+        "options": {
+            "A": "تشارلز ديكنز",
+            "B": "ويليام شكسبير",
+            "C": "فيكتور هوغو",
+            "D": "غوته"
+        },
+        "correctAnswer": "B",
+        "category": "من القائل؟",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q50.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q50.wav"
     }
 ]
