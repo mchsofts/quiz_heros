@@ -613,5 +613,20 @@
         "category": "السيرة النبوية",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q43.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q43.wav"
+    },
+    {
+        "id": "Q044",
+        "difficulty": "hard",
+        "question": "من الصحابي الذي كان دليل النبي ﷺ وأبي بكر في طريق الهجرة من مكة إلى المدينة؟",
+        "options": {
+            "A": "عبد الله بن أريقط",
+            "B": "عبد الله بن أبي بكر",
+            "C": "عامر بن فهيرة",
+            "D": "سراقة بن مالك"
+        },
+        "correctAnswer": "A",
+        "category": "السيرة النبوية",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q44.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q44.wav"
     }
 ]
