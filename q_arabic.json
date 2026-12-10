@@ -598,5 +598,20 @@
         "category": "السيرة النبوية",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q42.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q42.wav"
+    },
+    {
+        "id": "Q043",
+        "difficulty": "hard",
+        "question": "من الصحابي الذي اقترح على النبي ﷺ حفر الخندق حول المدينة في غزوة الأحزاب؟",
+        "options": {
+            "A": "حذيفة بن اليمان",
+            "B": "سلمان الفارسي",
+            "C": "المقداد بن عمرو",
+            "D": "أبو ذر الغفاري"
+        },
+        "correctAnswer": "B",
+        "category": "السيرة النبوية",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q43.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q43.wav"
     }
 ]
