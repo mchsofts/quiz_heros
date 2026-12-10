@@ -658,5 +658,20 @@
         "category": "السيرة النبوية",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q46.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q46.wav"
+    },
+    {
+        "id": "Q047",
+        "difficulty": "hard",
+        "question": "في أي سنة هجرية وقعت غزوة مؤتة؟",
+        "options": {
+            "A": "السنة السادسة",
+            "B": "السنة السابعة",
+            "C": "السنة الثامنة",
+            "D": "السنة التاسعة"
+        },
+        "correctAnswer": "C",
+        "category": "السيرة النبوية",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q47.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q47.wav"
     }
 ]
