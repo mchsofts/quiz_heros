@@ -553,5 +553,20 @@
         "category": "من القائل؟",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q39.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q39.wav"
+    },
+    {
+        "id": "Q040",
+        "difficulty": "hard",
+        "question": "من الصحابي الذي حمل رسالة النبي ﷺ إلى المقوقس، حاكم مصر؟",
+        "options": {
+            "A": "حاطب بن أبي بلتعة",
+            "B": "دحية الكلبي",
+            "C": "عبد الله بن حذافة السهمي",
+            "D": "عمرو بن العاص"
+        },
+        "correctAnswer": "A",
+        "category": "السيرة النبوية",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q40.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q40.wav"
     }
 ]
