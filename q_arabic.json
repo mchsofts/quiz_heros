@@ -733,5 +733,20 @@
         "category": "من القائل؟",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q51.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q51.wav"
+    },
+    {
+        "id": "Q052",
+        "difficulty": "medium",
+        "question": "من القائل: «السيف أصدق أنباءً من الكتبِ، في حدّه الحدّ بين الجدّ واللعبِ»؟",
+        "options": {
+            "A": "أبو تمام",
+            "B": "المتنبي",
+            "C": "أحمد شوقي",
+            "D": "عنترة بن شداد"
+        },
+        "correctAnswer": "A",
+        "category": "من القائل؟",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q52.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q52.wav"
     }
 ]
