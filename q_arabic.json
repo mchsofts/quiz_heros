@@ -583,5 +583,20 @@
         "category": "السيرة النبوية",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q41.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q41.wav"
+    },
+    {
+        "id": "Q042",
+        "difficulty": "hard",
+        "question": "من الصحابي الذي أرسله النبي ﷺ إلى قريش ليبلغهم أنه لن يتنازل عن دخول مكة لأداء العمرة قبل صلح الحديبية؟",
+        "options": {
+            "A": "عمر بن الخطاب",
+            "B": "عثمان بن عفان",
+            "C": "سعد بن أبي وقاص",
+            "D": "أبو عبيدة بن الجراح"
+        },
+        "correctAnswer": "B",
+        "category": "السيرة النبوية",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q42.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q42.wav"
     }
 ]
