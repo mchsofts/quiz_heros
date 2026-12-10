@@ -673,5 +673,20 @@
         "category": "السيرة النبوية",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q47.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q47.wav"
+    },
+    {
+        "id": "Q048",
+        "difficulty": "medium",
+        "question": "من القائل: «إذا الشعب يوماً أراد الحياة فلا بد أن يستجيب القدر»؟",
+        "options": {
+            "A": "أحمد شوقي",
+            "B": "أبو القاسم الشابي",
+            "C": "محمود درويش",
+            "D": "إيليا أبو ماضي"
+        },
+        "correctAnswer": "B",
+        "category": "من القائل؟",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q48.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q48.wav"
     }
 ]
