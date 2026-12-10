@@ -628,5 +628,20 @@
         "category": "السيرة النبوية",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q44.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q44.wav"
+    },
+    {
+        "id": "Q045",
+        "difficulty": "hard",
+        "question": "من الصحابي الذي كُلّف بتبليغ رسالة النبي ﷺ إلى هرقل، إمبراطور الروم؟",
+        "options": {
+            "A": "دحية الكلبي",
+            "B": "عمرو بن أمية الضمري",
+            "C": "حاطب بن أبي بلتعة",
+            "D": "عبد الله بن حذافة السهمي"
+        },
+        "correctAnswer": "A",
+        "category": "السيرة النبوية",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q45.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q45.wav"
     }
 ]
