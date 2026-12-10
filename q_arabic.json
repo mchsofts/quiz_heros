@@ -688,5 +688,20 @@
         "category": "من القائل؟",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q48.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q48.wav"
+    },
+    {
+        "id": "Q049",
+        "difficulty": "medium",
+        "question": "من القائل: «قم للمعلم وفّه التبجيلا، كاد المعلم أن يكون رسولا»؟",
+        "options": {
+            "A": "حافظ إبراهيم",
+            "B": "طرفة بن العبد",
+            "C": "بيد بن ربيعة",
+            "D": "عنترة بن شداد"
+        },
+        "correctAnswer": "A",
+        "category": "من القائل؟",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q49.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q49.wav"
     }
 ]
