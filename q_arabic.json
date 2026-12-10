@@ -489,7 +489,7 @@
       "D": "الزئبق"
     },
     "correctAnswer": "C",
-	"category": "كيمياء"
+	"category": "كيمياء",
     "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q35.wav",
     "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q35.wav"
   },
@@ -504,7 +504,7 @@
       "D": "هلسنكي"
     },
     "correctAnswer": "D",
-	"category": "الجغرافيا"
+	"category": "الجغرافيا",
     "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q36.wav",
     "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q36.wav"
   },
