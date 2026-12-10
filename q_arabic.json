@@ -568,5 +568,20 @@
         "category": "السيرة النبوية",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q40.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q40.wav"
+    },
+    {
+        "id": "Q041",
+        "difficulty": "hard",
+        "question": "من الصحابي الذي نام في فراش النبي ﷺ ليلة الهجرة عندما اجتمعت قريش لقتله؟",
+        "options": {
+            "A": "أبو بكر الصديق",
+            "B": "علي بن أبي طالب",
+            "C": "زيد بن حارثة",
+            "D": "عثمان بن عفان"
+        },
+        "correctAnswer": "D",
+        "category": "السيرة النبوية",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q41.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q41.wav"
     }
 ]
