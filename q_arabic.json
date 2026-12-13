@@ -778,5 +778,20 @@
         "category": "التاريخ",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q54.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q54.wav"
+    },
+    {
+        "id": "Q055",
+        "difficulty": "easy",
+        "question": "ما اسم الجهاز المستخدم لقياس الضغط الجوي؟",
+        "options": {
+            "A": "الترمومتر",
+            "B": "البارومتر",
+            "C": "الأنيمومتر",
+            "D": "الهيدرومتر"
+        },
+        "correctAnswer": "B",
+        "category": "كمياء",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q55.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q55.wav"
     }
 ]
