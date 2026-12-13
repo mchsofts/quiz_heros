@@ -763,5 +763,20 @@
         "category": "جغرفيا",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q53.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q53.wav"
+    },
+    {
+        "id": "Q054",
+        "difficulty": "hard",
+        "question": "من مؤلف رواية «دون كيشوت» الشهيرة؟",
+        "options": {
+            "A": "فيكتور هوغو",
+            "B": "ميغيل دي ثيربانتس",
+            "C": "ويليام شكسبير",
+            "D": "ليو تولستوي"
+        },
+        "correctAnswer": "B",
+        "category": "التاريخ",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q54.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q54.wav"
     }
 ]
