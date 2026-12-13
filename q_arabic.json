@@ -748,5 +748,20 @@
         "category": "من القائل؟",
         "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q52.wav",
         "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q52.wav"
+    },
+    {
+        "id": "Q053",
+        "difficulty": "medium",
+        "question": "ما هي عاصمة كندا؟",
+        "options": {
+            "A": "تورونتو",
+            "B": "مونتريال",
+            "C": "فانكوفر",
+            "D": "أوتاوا"
+        },
+        "correctAnswer": "D",
+        "category": "جغرفيا",
+        "questionAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-q53.wav",
+        "callerAudio": "https://cdn.jsdelivr.net/gh/mchsofts/quiz_heros@refs/heads/main/ar_audio/ar-help-q53.wav"
     }
 ]
